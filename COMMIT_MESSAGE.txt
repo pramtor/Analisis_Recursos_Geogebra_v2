@@ -1,0 +1,28 @@
+Revisa la propuesta con libros de texto: 5 bloques nuevos y contraste
+
+Actualiza index.html tras contrastar el catálogo con los índices de 1.º-4.º de
+ESO, Matemáticas Generales de 1.º y CC. SS. II de 2.º de Bachillerato (GENiOX)
+y el temario de 2.º de Ciencias de calculo.cc.
+
+Cambios:
+- Cinco bloques nuevos (25 en total): Proporcionalidad y finanzas, Sucesiones y
+  progresiones, Combinatoria, Programación lineal e inecuaciones, y
+  Distribuciones, inferencia y regresión. 192 recursos cambian de bloque; los
+  reclasificados pasan a confianza media.
+- Relevancia por nivel en cada bloque; Demostraciones visuales pasa a Media.
+- Etiquetas de itinerario (#ITIN-MATI, GEN, CCSS, CIE, 4B), filtro en Explorar,
+  insignia en las fichas y columna en el CSV.
+- Resumen: mapa de calor autor x bloque, celdas naranjas en la cobertura (10
+  recursos o menos) y tabla de contraste con libros (40 temas, huecos en rojo,
+  clic para abrir Explorar).
+- Grafo simplificado (9 autores, 17 bloques, 5 niveles).
+- Octava unidad didáctica (Números, proporcionalidad y sucesiones) en las
+  fichas LaTeX.
+
+Límites:
+- Los recuentos del contraste salen de palabras del título: son una cota
+  inferior.
+- Solo un recurso lleva la etiqueta de itinerario de CC. SS.
+- Los bloques nuevos no tienen códigos de saberes; los de ESO y Matemáticas II
+  siguen sin contrastarse con el BOJA.
+- Datos de la API pública de GeoGebra a 17/12/2026.
